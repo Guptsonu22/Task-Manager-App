@@ -5,7 +5,7 @@
 ### A premium, full-stack task management application built with the MERN stack.
 Manage your daily workflows across **Todo**, **In Progress**, and **Done** stages with interactive drag-and-drop.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-6366f1?style=for-the-badge)](https://your-deployed-url.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-6366f1?style=for-the-badge)](https://task-manager-app-swart-seven.vercel.app/)
 [![Backend API](https://img.shields.io/badge/Backend%20API-Render-10b981?style=for-the-badge)](https://your-backend.onrender.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber500?style=for-the-badge)](LICENSE)
 
@@ -20,6 +20,9 @@ Manage your daily workflows across **Todo**, **In Progress**, and **Done** stage
 
 ### User Authentication
 ![Login Screen Mockup](./docs/login_mockup.png)
+
+### Create & Edit Task Modal
+![Create Task Modal Mockup](./docs/modal_mockup.png)
 
 > **Note:** The screenshots above are high-fidelity mockups of the application's interface. To use your own screenshots, replace the files in the `docs/` folder.
 
@@ -198,6 +201,9 @@ All task routes require a valid JWT token passed in the `Authorization` header a
 ---
 
 ## 🧠 Design Tradeoffs & Assumptions
+
+> [!IMPORTANT]
+> **Core Focus**: Focused on delivering a polished and fully functional task management experience with clean UI/UX, responsive design, and drag-and-drop interactions instead of implementing enterprise-scale architecture or advanced collaboration features.
 
 ### Technical Assumptions
 1. **Isolated Boards**: The app behaves as a personal workspace. Users can only manage tasks they created, with no team sharing capability implemented for this version.
